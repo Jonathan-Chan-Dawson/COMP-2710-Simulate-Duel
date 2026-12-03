@@ -1,7 +1,7 @@
 /*
 Final Class Has 3 Duelists:
 Aaron (1/3), Bob (1/2), and Charlie (1/1)
-
+may not need
 */
 #include <iostream>
 #include <string>
