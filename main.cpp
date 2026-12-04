@@ -62,6 +62,8 @@ bool shoot(double prob)
   return (rand() / (RAND_MAX + 1.0)) < prob;
 }
 
+/* Strategy 1: Aaron Shoots the Strongest Person */
+/* Strategy 2: Aaron Shoots the Strongest Person, But Misses His First Shot*/
 void run_strategy(int strategy, int &a_wins, int &b_wins, int &c_wins)
 {
   verbose = false;
