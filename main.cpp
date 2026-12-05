@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include <assert.h>
 #include <ctime>
+
 using namespace std;
 
 const int TOTAL_RUNS = 10000;        // number of duels per strategy
@@ -40,12 +41,12 @@ int main()
   test_Aaron_shoots2();
 
   int a1 = 0, b1 = 0, c1 = 0;
-  cout << "Ready to test strategy 1 (run " << TOTAL_RUNS << " times):\n";
+  cout << "\nReady to test strategy 1 (run " << TOTAL_RUNS << " times):\n";
   run_strategy(1, a1, b1, c1);
   print_results(a1, b1, c1);
 
   int a2 = 0, b2 = 0, c2 = 0;
-  cout << "Ready to test strategy 2 (run " << TOTAL_RUNS << " times):\n";
+  cout << "\nReady to test strategy 2 (run " << TOTAL_RUNS << " times):\n";
   run_strategy(2, a2, b2, c2);
   print_results(a2, b2, c2);
 
@@ -231,7 +232,7 @@ void Aaron_shoots2(bool &B_alive, bool &C_alive)
 // unit test drivers
 void test_at_least_two_alive(void)
 {
-  cout << "\nUnit Testing 1: Function - at_least_two_alive()\n";
+  cout << "\nUNIT TESTING 1: Function - at_least_two_alive()\n";
 
   cout << "Case 1: Aaron alive, Bob alive, Charlie alive\n";
   assert(true == at_least_two_alive(true, true, true));
